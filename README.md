@@ -180,4 +180,4 @@ This repository is a hands-on learning project focused on:
 
 **MD-Designer**
 
-GitHub: [MD-Designer](https://github.com/MD-Designer
+GitHub: [MD-Designer](https://github.com/MD-Designer)
