@@ -2,6 +2,7 @@ import pytest
 
 from product_management.product import Product
 
+
 def test_product_creation():
     product = Product("Laptop", 2000, 5, "Technology")
     
